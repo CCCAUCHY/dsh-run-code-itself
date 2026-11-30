@@ -1,0 +1,3 @@
+# Shared pnpm store and cache for this workspace.
+storeDir: /var/data/dsh-workspace-Flatpak/additionalWritableRoots/package/pnpm-store
+cacheDir: /pubdir/single_btrfs/dsh-workspace-single/additionalWritableRoots/build-cache/pnpm-cache
